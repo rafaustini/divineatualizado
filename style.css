@@ -1,0 +1,99 @@
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: rgb(63, 44, 44);
+    background-color: rgb(255, 242, 249);
+
+}
+
+.container{
+    width: 90%;
+    max-width: 1200px;
+
+}
+
+/*
+Isso é um exemplo de comentário,
+nada será reconhecido como CSS enquanto estiver 
+dentro desta estrutura 
+*/
+
+/*Cabeçalho*/
+
+.Titulo {
+font-family: "Libertinus Serif Display", system-ui;
+font-weight: 400;
+font-style: normal;
+
+}
+
+
+
+
+
+header{
+background-color: rgb(104, 69, 69);  
+padding-left: 20px;  
+
+}
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+
+}
+.menu a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    transition: color 0.5s;
+}
+
+.menu a:hover{
+    color: blueviolet;
+}
+
+/* Conteúdo principal*/
+
+main{
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.card-container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap; /* Responsivo*/
+
+}
+
+.card {
+    background-color: aliceblue;
+    padding: 20px;
+    min-width: 250px;
+    flex: 1;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 3);
+    transition: transform 0.3s;
+
+    
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    background-color: rgb(251, 203, 255);
+    color: aliceblue;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-top: 40px;
+}
